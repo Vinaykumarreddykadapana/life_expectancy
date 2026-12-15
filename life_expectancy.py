@@ -23,7 +23,6 @@ plt.show()
 df.info()
 unique_values = df['Country'].unique()
 
-
 unique_values
 
 
