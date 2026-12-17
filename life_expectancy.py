@@ -24,8 +24,6 @@ df.info()
 unique_values = df['Country'].unique()
 
 unique_values
-
-
 len(unique_values)
 
 
