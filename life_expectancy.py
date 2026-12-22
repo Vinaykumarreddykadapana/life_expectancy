@@ -12,6 +12,7 @@ df.describe()
 df.corr()
 
 import seaborn as sns
+
 import matplotlib.pyplot as plt
 plt.figure(figsize=(10,8))
 sns.heatmap(df.corr(),annot=True)
